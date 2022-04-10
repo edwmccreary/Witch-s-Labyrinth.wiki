@@ -22,6 +22,13 @@ appearance of enemy type dependent on stage level, or XP level
 record player input at stage start, save at stage end or game over
 save state at stage start, or at certain points regularly record all position and state information as JSON
 
+### Player Trail
+the new player trail is not a passive ability.
+to activate the player trail, double tap the direction stick to start running, you lay a trail as you run. 
+You cannot about-face while running, if you do you stop running and the trail disappears.
+The trail disappears if you stop running.
+
+
 
 
 
